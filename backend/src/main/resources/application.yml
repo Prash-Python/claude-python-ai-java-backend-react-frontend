@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://postgres:5432/airline}
+    username: ${SPRING_DATASOURCE_USERNAME:airline}
+    password: ${SPRING_DATASOURCE_PASSWORD:airline}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    show-sql: true
+
+agent:
+  service:
+    url: ${AGENT_SERVICE_URL:http://agents:8000}
+
+logging:
+  level:
+    com.airline: INFO
