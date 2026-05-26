@@ -1,0 +1,27 @@
+# Java
+backend/target/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+
+# Node
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Python
+agents/__pycache__/
+agents/**/__pycache__/
+agents/.venv/
+agents/*.egg-info/
+*.pyc
+
+# Local env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
